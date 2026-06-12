@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+    <title>Next level fitness</title>
+</head>
+<body>
+    <!-- <!header section code> -->
+    <header>
+        <div class="logo-container">
+            <img src="img/Gymm  logo.jpg" alt="Logo" class="logo-img">
+
+        </div>
+        <a href="#home" class="logo">Next level<span>Fitness</span></a>
+        <div class='bx bx-menu' id="menu-icon"></div>
+        <ul class="navbar">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#plans">PRICING</a></li>
+            <li><a href="#about">ABOUT</a></li>
+        </ul>
+        <div class="top-btn">
+            <a href="#footer" class="nav-btn">CONTACT US</a>
+        </div>
+    </header>
+    <!-- HOME SECTION CODE -->
+    <section class="home" id="home">
+        <div class="home-content" data-aos="zoom-in">
+            <h2 class="heading"><span>7 DAYS GYM WILL OPEN BETWEEN (5:00AM) TO (10:00PM)</span></h2>
+            <h3>Build Your</h3>
+            <h1>Dream Physique</h1>
+            <h3><span class="multiple-text">BodyBuilding</span></h3>
+
+            <p>The Gym doesn't ask silly questions,the gym understands.
+                A 1 hour Workout is 4% of your day.
+            </p>
+            <a href="#footer" class="btn">CONTACT US</a>
+            <!-- <div class="home-img">
+                <img src="img/project purpose pic.webp" alt="person working out">
+            </div> -->
+        </div>
+    </section>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        
+        AOS.init({
+            offset: 250,
+            duration: 1000,
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js.js"></script>
+    <!-- services section code> -->
+    <section class="services" id="services">
+        <span id="services-anchor"></span>
+        <h2 class="heading" data-aos="zoom-in-down">>Our<span>services</span></h2>
+        <div class="services-content" data-aos="zoom-in-up">
+            <a href="#service1" class="row">
+                 <img src="img/physical fitness.jpeg" alt="">
+                 <h4>Physical fitness</h4>
+            </a>
+
+            <a href="#service2" class="row">
+                 <img src="img/skinny to bodybuilding.jpg" alt="">
+                 <h4>Weight Gain</h4>
+            </a> 
+
+            <a href="#service3" class="row">
+                <img src="img/strength training.jpg" alt="">
+                <h4>Strength Training</h4>
+            </a>
+
+            <a href="#service4" class="row">
+                 <img src="img/project purpose pic.webp" alt="">
+                  <h4>Weight Lifting</h4>
+            </a>
+
+            <a href="#service5" class="row">
+                <img src="img/cardio.webp" alt="">
+                <h4>Cardio</h4>
+            </a>
+            
+            <a href="#service6" class="row">
+                 <img src="img/slim.jpg" alt="">
+                 <h4>Weight Loss</h4>
+            </a>
+        </div>
+    </section>
+
+    <!-- SERVICES POPUPS -->
+    <div id="service1" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Physical Fitness</h2>
+            <p>
+                Our Physical Fitness program is designed to improve overall 
+                strength, stamina, flexibility, and endurance. With structured workout 
+                routines and expert guidance, we help you build a strong, healthy, and 
+                active lifestyle suitable for all fitness levels.
+            </p>
+        </div>
+    </div>
+    
+    <div id="service2" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Weight Gain</h2>
+            <p>
+                Our Weight Gain program focuses on lean muscle development 
+                through strength training, progressive overload, and proper 
+                nutrition guidance. It is ideal for individuals looking to 
+                increase healthy body mass safely and effectively.
+            </p>
+        </div>
+    </div>
+    <div id="service3" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Strength Training</h2>
+            <p>
+                Strength Training programs are designed to increase muscle power, 
+                improve posture, and enhance overall physical performance. Our 
+                trainers guide you through scientifically planned workouts to build 
+                strength safely and efficiently.
+            </p>
+        </div>
+    </div>
+    
+    <div id="service4" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Weight Lifting</h2>
+            <p>
+                Weight Lifting training helps in muscle growth, bone strength, and 
+                metabolic improvement. With proper technique and supervised training, 
+                we ensure maximum results while minimizing the risk of injury.</p>
+        </div>
+    </div>
+
+    <div id="service5" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Cardio</h2>
+            <p>
+                Our Cardio training programs improve heart health, increase stamina, and 
+                aid in calorie burning. Sessions include treadmill, cycling, and high-energy 
+                cardio workouts tailored to individual fitness goals.
+            </p>
+        </div>
+    </div>
+
+    <div id="service6" class="modal">
+        <div class="modal-content">
+            <a href="#services-anchor" class="close-btn">&times;</a>
+            <h2>Weight Loss</h2>
+            <p>
+                Our Weight Loss program combines fat-burning workouts, cardio training, and 
+                personalized fitness plans to help you reduce body fat, improve metabolism, 
+                and achieve sustainable long-term results.
+            </p>
+        </div>
+    </div>
+
+
+    <section class="about" id="about">
+        <h2 class="heading" data-aos="zoom-in-down">About<span>us</span></h2> 
+        <div class="about-img" data-aos="fade-right">
+            <img src="img/about picture.jpeg" alt="Our gym facility">
+        </div>
+        <div class="about-content" data-aos="zoom-in-up">
+            <h2 class="heading">Why choose us?</h2>
+            <p>Community, certified trainers, and state-of-the-art equipment to help you reach your fitness goals.</p>
+            <p> Our personalized workout plans, flexible membership options, and clean, safe environment make us the
+                perfect choice for beginners and athletes alike. </p>
+            <p> We focus on your individual progress, offering expert guidance and motivation every step of the way. At
+                Royal Fitness, your success is our priority!</p>
+            <p> Enjoy a welcoming atmosphere where every member is valued, and take advantage of our regular fitness
+                workshops and events to keep you inspired and on track.</p>
+            <p>Our gym is open early and late, so you can train whenever it fits your schedule. We're committed to
+                making fitness accessible and enjoyable for everyone!</p>
+
+            <a href="#footer" class="btn">CONTACT US</a>
+        </div>
+    </section>
+    <!-- Trainer box code> -->
+    <div class="trainer-box" data-aos="zoom-in-up">
+        <span id="trainers-anchor"></span>
+        <h1><span>We Have TRAINERS</span></h1>
+        <div class="trainer-list">
+            <a href="#trainer1" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 1">
+                <p>Trainer 1</p>
+            </a>
+            <a href="#trainer2" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 2">
+                <p>Trainer 2</p>
+            </a>
+            <a href="#trainer3" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 3">
+                <p>Trainer 3</p>
+            </a>
+            <a href="#trainer4" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 4">
+                <p>Trainer 4</p>
+            </a>
+            <a href="#trainer5" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 5">
+                <p>Trainer 5</p>
+            </a>
+            <a href="#trainer6" class="trainer-card">
+                <img src="img/trainer.jpeg" alt="Trainer 6">
+                <p>Trainer 6</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- TRAINER POPUPS -->
+    <div id="trainer1" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Sameer</h2>
+            <p><b>Gender:</b> Male</p>
+            <p><b>Age:</b> 28 Years</p>
+            <p><b>Experience:</b> 6 Years (Strength & Fitness)</p>
+        </div>
+    </div>
+    
+    <div id="trainer2" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Aman Verma</h2>
+            <p><b>Gender:</b> Male</p>
+            <p><b>Age:</b> 30 Years</p>
+            <p><b>Experience:</b> 8 Years (Bodybuilding)</p>
+        </div>
+    </div>
+    
+    <div id="trainer3" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Rohit Singh</h2>
+            <p><b>Gender:</b> Male</p>
+            <p><b>Age:</b> 27 Years</p>
+            <p><b>Experience:</b> 5 Years (Weight Training)</p>
+        </div>
+    </div>
+    
+    <div id="trainer4" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Neha Kapoor</h2>
+            <p><b>Gender:</b> Female</p>
+            <p><b>Age:</b> 26 Years</p>
+            <p><b>Experience:</b> 4 Years (Cardio & Zumba)</p>
+        </div>
+    </div>
+    
+    <div id="trainer5" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Vikram Thakur</h2>
+            <p><b>Gender:</b> Male</p>
+            <p><b>Age:</b> 32 Years</p>
+            <p><b>Experience:</b> 10 Years (Advanced Training)</p>
+        </div>
+    </div>
+    
+    <div id="trainer6" class="modal">
+        <div class="modal-content">
+            <a href="#trainers-anchor" class="close-btn">&times;</a>
+            <h2>Pooja Mehta</h2>
+            <p><b>Gender:</b> Female</p>
+            <p><b>Age:</b> 25 Years</p>
+            <p><b>Experience:</b> 3 Years (Yoga & Fat Loss)</p>
+        </div>
+    </div>
+
+    
+    <!-- Pricing sectionn code -->
+    <section class="plans" id="plans">
+        <h2 class="heading" data-aos="zoom-in-up">Our <span>plans</span></h2>
+        <div class="plans-content">
+            <div class="box" data-aos="zoom-in-up">
+                <h3>Basic</h3>
+                <h2><span>1 Month package</span></h2>
+                <ul>
+                    <li>Gym Fee=₹700/-</li>
+                    <li>Cardio Gym Fee=₹700/-</li>
+                    <li>Gym + Cardio Fee=₹1200/-</li>
+                </ul>
+                <a href="#footer">CONTACT US
+                    <i class="bx bx-right-arrow-alt"></i></a>
+            </div>
+
+            <div class="box" data-aos="zoom-in-up">
+                <h3>Standard</h3>
+                <h2><span>3 Month Package</span></h2>
+                <ul>
+                    <li>Gym Fee=₹2100/-</li>
+                    <li>Gym + Cardio Fee=₹3000/-</li>
+                    <li>Get One Month Free</li>
+                </ul>
+                <a href="#footer">CONTACT US
+                    <i class="bx bx-right-arrow-alt"></i></a>
+            </div>
+
+            <div class="box" data-aos="zoom-in-up">
+                <h3>Pro</h3>
+                <h2><span>6 Months Package</span></h2>
+                <ul>
+                    <li>Gym Fee=₹4200/-</li>
+                    <li>Cardio+Gym Fee=₹6000/-</li>
+                    <li>Get Two Month Free+ One Gym T-shirt</li>
+                </ul>
+                <a href="#footer">CONTACT US
+                    <i class="bx bx-right-arrow-alt"></i></a>
+            </div>
+            <div class="box" data-aos="zoom-in-up">
+                <h3>Premium</h3>
+                <h2><span>1 Year Package</span></h2>
+                <ul>
+                    <li>Gym Fee=₹8200/-</li>
+                    <li>Cardio +Gym Fee=₹12000/-</li>
+                    <li>Get Three Month Free+ 1 Gym bag+1 Gym T-shirt</li>
+                </ul>
+                <a href="#footer">CONTACT US
+                    <i class="bx bx-right-arrow-alt"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <header>
+        <div class="slider-container">
+            <div class="slider-track">
+                <div class="slide"><img src="img/gym pics.jpg" alt="Gym 1"></div>
+                <div class="slide"><img src="img/gym pic 7.jpg" alt="Gym 3"></div>
+                <div class="slide"><img src="img/gym pic 5.jpg" alt="Gym 4"></div>
+                <div class="slide"><img src="img/gym pic 4.jpg" alt="Gym 5"></div>
+                <div class="slide"><img src="img/gym pic 3.jpg" alt="Gym 6"></div>
+                <div class="slide"><img src="img/gym.pic 2.jpg" alt="Gym 7"></div>
+      <div class="slide"><img src="img/gym pics.jpg" alt="Gym 1"></div>
+                <!-- <duplicate images for loop></duplicate> -->
+                                 <div class="slide"><img src="img/gym pics.jpg" alt="Gym 1"></div>
+                <div class="slide"><img src="img/gym pic 7.jpg" alt="Gym 3"></div>
+                <div class="slide"><img src="img/gym pic 5.jpg" alt="Gym 4"></div>
+                <div class="slide"><img src="img/gym pic 4.jpg" alt="Gym 5"></div>
+                <div class="slide"><img src="img/gym pic 3.jpg" alt="Gym 6"></div>
+                <div class="slide"><img src="img/gym.pic 2.jpg" alt="Gym 7"></div>
+                <div class="slide"><img src="img/gym pics.jpg" alt="Gym 1"></div>
+
+            </div>
+        </div>
+        </header>
+    <!-- review section code -->
+    <!-- <section class="review" id="review">
+        <div class="review-box">
+            <h2 class="heading">client<span>reviews</span></h2>
+            <div class="wrapper">
+                <div class="review-items">
+                    <h2>ravi</h2>
+                    <div class="rating">
+                        <div class='bx bxs-star'></div>
+                        <div class='bx bxs-star'></div>
+                        <div class='bx bxs-star'></div>
+                        <div class='bx bxs-star'></div>
+                        <div class='bx bxs-star'></div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Porro eveniet quia excepturi nihil
+                        sapiente! Minima dignissimos dolorum doloribus qui, corrupti rerum accusantium natus recusandae
+                        magnam eos, numquam ut, dolorem quibusdam?</p>
+                </div>
+            </div>
+            <div class="review-items">
+
+                <h2>vivek</h2>
+                <div class="rating">
+                    <div class='bx bxs-star'></div>
+                    <div class='bx bxs-star'></div>
+                    <div class='bx bxs-star'></div>
+                    <div class='bx bxs-star'></div>
+                    <div class='bx bxs-star'></div>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Porro eveniet quia excepturi nihil
+                    sapiente! Minima dignissimos dolorum doloribus qui, corrupti rerum accusantium natus recusandae
+                    magnam eos, numquam ut, dolorem quibusdam?</p>
+            </div>
+        </div>
+        <div class="review-items">
+            <h2>manu</h2>
+            <div class="rating">
+                <div class='bx bxs-star'></div>
+                <div class='bx bxs-star'></div>
+                <div class='bx bxs-star'></div>
+                <div class='bx bxs-star'></div>
+                <div class='bx bxs-star'></div>
+            </div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Porro eveniet quia excepturi nihil sapiente!
+                Minima dignissimos dolorum doloribus qui, corrupti rerum accusantium natus recusandae magnam eos,
+                numquam ut, dolorem quibusdam?</p>
+        </div>
+        </div>
+    </section> -->
+
+
+    <!-- footer section code -->
+
+    <footer class="footer" id="footer">
+        <div class="social">
+            <a href="tel:+9056444632"><i class='bx bx-phone'></i></a>
+            <a href="mailto:gurimanro@gmail.Com"><i class='bx bx-envelope'></i></a>
+            <a href="https://www.instagram.com/next_level_fitneses"><i class='bx bxl-instagram'></i></a>
+            <a href="https://wa.me/8427133431" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+
+        </div>
+
+
+        <p class="copyright">
+            &copy; 2023 Next level Fitness. All rights reserved. | Designed by <a href="tel:7018893136"
+                target="_blank">Sammy/7018893136</a>
+        </p>
+    </footer>
+</body>
+
+</html>
+
